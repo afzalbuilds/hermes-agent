@@ -1,0 +1,18 @@
+name: vehicle-equipment-market
+title: Vehicle & Equipment Market
+repo: https://github.com/FuelMyAgent/vehicle-equipment-market
+sha: 2c0b193c8942a6a71f983a73209b6c3a8caf7f51
+version: "1.0.1"
+description: "Research used-car, auction and heavy-equipment prices from chat: used and new car listings from CARFAX, CarMax and Cars For Sale (US), AutoScout24 (Europe), Trade Me (New Zealand) and YallaMotor (Gulf and Egypt); fair-price checks against comparable listings with median, middle half and sample size; Cars & Bids results, live Bring a Trailer auctions and Copart salvage lots; EV range, charging and list prices from EV Database; heavy equipment from Rock & Dirt, Machinery Trader, MachineryZone, Machineseeker, IronPlanet and AuctionTime, with Caterpillar specs; Pick-n-Pull junkyard inventory from Row52; and saved watches for new listings and price changes. Eight workflow skills (used-car search, fair-price check, car auctions, EV specs, equipment prices, salvage-yard search, listing watch, cost estimate) drive eighteen Actors on Apify's hosted MCP server (Streamable HTTP at https://mcp.apify.com). Agent Plugins v1 package (plugin.json + mcp.json + skills/), configuration only, no local code. Disclosure — every tool call goes to Apify's hosted MCP server at mcp.apify.com and starts a pay-per-result run of an Actor published by the plugin's author (Apify user muhammadafzal), who is paid for each run; runs are billed to the user's own Apify account (about USD 0.002 to 0.05 per result plus up to USD 0.10 per run; searches that find nothing normally charge only the start fee). Makes, models, places or ZIP codes, price and mileage filters and listing links are sent to Apify; the Actors read public listing and auction pages and never sign in, and the results are kept in the user's Apify datasets. Find and compare only: the plugin never bids, buys, contacts sellers or sends personal details, prices are labelled as listing snapshots, not offers or valuations, and private sellers' names, number plates and phone numbers are kept out of answers and files. The skills name the Actors as the author's paid Actors, show the cost and wait for a yes before the first paid run. Apify sign-in is OAuth, which Hermes runs only for a server in the user's own config, so the README has the user add the same-name server with `hermes mcp add vehicle-market-data --auth oauth`; that entry replaces the package's own, so the user adds `trust: untrusted` to it to keep Hermes asking before each paid run. The tool set is served by the remote server at runtime and is not covered by the pinned sha. No telemetry. Independent tool, not affiliated with the listing and auction sites, Caterpillar or Apify."
+maintainer: FuelMyAgent
+tier: community
+category: tools
+docs_url: https://github.com/FuelMyAgent/vehicle-equipment-market#readme
+requires_hermes: ">=0.21.6"
+readme: true
+platforms: []
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
